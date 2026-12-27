@@ -1,0 +1,1 @@
+reward@img@news;everyone;custom@Welcome to Evergreen TLL!@I’ve prepared something for you...;diamonds=1000/add,food=2500/add,coins=5000;theFirstMail
