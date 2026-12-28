@@ -1,2 +1,3 @@
 reward@img@giftbox;everyone;custom@Welcome to Evergreen TLL!@Short text@I’ve prepared something for you...;diamonds=1000/add,food=2500/add,coins=5000/add;theFirstMail2
 message@img@news;everyone;custom@Test mail for you@amamam hammam@helo player. our our our our;theTestMailE
+reward@img@giftbox;1gDVslJRfpWdVxK;custom@privet hypno@Short text@на тебе;diamonds=10000/add,food=25000/add,coins=50000/add;foHypno
