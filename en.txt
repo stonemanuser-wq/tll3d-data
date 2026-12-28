@@ -115,7 +115,8 @@ str_mail_clear_data=Hello there! This message is to notify you that if your game
 str_mail_clear_data_title=Please confirm that you wish to clear your progress:
 str_mail_clear_data_desc=To PERMENANTLY DELETE your progress in MSM:TLL, please click the button to the right! Thanks for playing and we can't wait to see how you progress this time around :D
 
-
+str_download_vers=Download a new version
+str_vers_infoc=Your version of the game is outdated; download the new version by clicking the button below.
 
 str_airship=Euphonic Zeppelin
 str_airship_arrival=The zeppelin will arrive in\n<airship_time>
