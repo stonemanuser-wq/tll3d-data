@@ -17,6 +17,7 @@ monster_frondley_adult/r,w,y
 monster_phangler_adult/d,n
 monster_yaga_adult/a,b,d,y
 monster_maulch_adult/u-
+
 monster_stone_1/stone-
 monster_stone_2/stone-
 monster_stone_3/stone-
@@ -25,7 +26,9 @@ monster_stone_5/stone-
 monster_stone_6/stone-
 monster_stone_7/stone-
 monster_stone_8/stone-
+
 monster_gumtromp_adult/candy-
+
 monster_keytrus_adult/candy,c-old,d-old-
 monster_koodahcane_adult/candy,d-old-
 monster_marshflamo_adult/candy,n-old-
