@@ -3,3 +3,4 @@ deco_heart_tree/percent/40
 deco_tlTotem/percent/60
 deco_tongue_tree/percent/40
 deco_upside-tree/percent/60
+monster_phangler_adult/percent/60
