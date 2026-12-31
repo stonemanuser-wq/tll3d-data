@@ -5,3 +5,4 @@ reward@img@giftbox;1gDVslJRfpWdVxK;custom@Mail for hypno@gifts@подарок ч
 reward@img@giftbox;y65T9joJiwvTDJnDZB2a;custom@Gift@Blank@I’ve prepared something for you...;diamonds=99999999/add,food=99999999/add,coins=99999999/add;GiftToMee
 
 reward@img@christmas;everyone;custom@Merry Christmas@ho ho ho@hapi nu near! ;monster=monster_flootfly_adult*lvl=4*sub_lvl=4*name=Carrots*costume=costume_1*statue=False*savedeggs=*island=EM,diamonds=100/add,food=2500/add,coins=10000/add;ChristmasMailllll
+reward@img@christmas;everyone;custom@And this...@2027 ho ho ho@hapi nu near! ;monster=monster_frondley_adult*lvl=4*sub_lvl=4*name=Mmmmmmmmm*costume=costume_4*statue=False*savedeggs=*island=EM,diamonds=100/add,food=2500/add,coins=10000/add;ChristmasMail2
