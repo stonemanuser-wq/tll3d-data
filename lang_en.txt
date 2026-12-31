@@ -62,6 +62,7 @@ str_mail_creator_gift_title=Diamond Gift Incoming!
 str_mail_creator_gift_desc=You've received a gift from the TLL Staff- be sure to claim it!
 btn_upgrade=Upgrade
 btn_download=Download
+btn_exit=Exit
 
 str_mail_gift=You've got a gift!\nIt's:
 str_mail_gift_title=Diamond Gift Incoming! 
