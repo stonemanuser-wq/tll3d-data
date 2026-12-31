@@ -29,4 +29,4 @@ monster_spunge_adult/60/09:00:00
 monster_coral_adult/55/10:00:00
 monster_bannik_adult/55/10:00:00
 monster_leshy_adult/55/10:00:00
-monster_yaga_adult/40/24:00:00
+monster_yaga_adult/40/15:00:00
