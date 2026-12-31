@@ -2,4 +2,4 @@ reward@img@giftbox;everyone;custom@Welcome to Evergreen TLL!@gifts for new playe
 message@img@news;everyone;custom@Test mail for you@amamam hammam@helo player. our our our our;theTestMailE
 reward@img@giftbox;1gDVslJRfpWdVxK;custom@Mail for hypno@gifts@подарок чисто для тебя да шобы ты был богат бизнесмен;diamonds=10000/add,food=5000000/add,coins=100000/add;foHypnooo2new
 message@img@news;everyone;custom@New song on Evergreen Marsh!@New version of the song@Im added a new version of song for Evergreen marsh, im making this for the tests and im return old version coming soon... : Developer;NewsaMus
-reward@img@giftbox;y65T9joJiwvTDJnDZB2a;custom@Gift@Blank@I’ve prepared something for you...;diamonds=99999999/add,food=99999999/add,coins=99999999/add;GiftToMe
+reward@img@giftbox;y65T9joJiwvTDJnDZB2a;custom@Gift@Blank@I’ve prepared something for you...;diamonds=99999999/add,food=99999999/add,coins=99999999/add;GiftToMee
