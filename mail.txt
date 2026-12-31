@@ -3,3 +3,5 @@ message@img@news;everyone;custom@Test mail for you@amamam hammam@helo player. ou
 reward@img@giftbox;1gDVslJRfpWdVxK;custom@Mail for hypno@gifts@подарок чисто для тебя да шобы ты был богат бизнесмен;diamonds=10000/add,food=5000000/add,coins=100000/add;foHypnooo2new
 
 reward@img@giftbox;y65T9joJiwvTDJnDZB2a;custom@Gift@Blank@I’ve prepared something for you...;diamonds=99999999/add,food=99999999/add,coins=99999999/add;GiftToMee
+
+reward@img@giftbox;everyone;custom@Merry Christmas@ho ho ho@hapi nu near! ;diamonds=100/add,food=2500/add,coins=10000/add;monster=monster_leshy_adult*lvl=3*sublvl=0*name=Berry*costume=costume_2*statue=false*savedeggs=*island=EM;ChristmasMail
