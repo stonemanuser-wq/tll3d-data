@@ -1,6 +1,6 @@
-deco_baloony/percent/90
-deco_heart_tree/percent/40
-deco_tlTotem/percent/60
-deco_tongue_tree/percent/40
-deco_upside-tree/percent/60
-monster_phangler_adult/percent/60
+deco_baloony/percent/20
+deco_heart_tree/percent/20
+deco_tlTotem/percent/40
+deco_tongue_tree/percent/20
+deco_upside-tree/percent/40
+monster_phangler_adult/percent/40
