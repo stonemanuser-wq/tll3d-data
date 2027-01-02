@@ -2,6 +2,7 @@ monster_potbelly_adult/b
 monster_tweedle_adult/a
 monster_toejammer_adult/d
 monster_flootfly_adult/y
+monster_noggin_adult/c
 
 monster_dandidoo_adult/a,b
 monster_oaktopus_adult/b,d
