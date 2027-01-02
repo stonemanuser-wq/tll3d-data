@@ -19,6 +19,8 @@ monster_phangler_adult/d,n
 monster_yaga_adult/a,b,d,y
 monster_maulch_adult/u
 
+monster_fwog_adult/cd
+
 monster_stone_1/stone
 monster_stone_2/stone
 monster_stone_3/stone
