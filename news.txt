@@ -1,2 +1,2 @@
 em_new_island;Promotion_images.png
-em_upg;upgem.png
+em_upg;upgem.png;https://www.youtube.com/redirect?event=comments&redir_token=QVBBeU1haVdyeU14QlVZaEJESU5BMjV3ZGxkM3xBTnNnTVlRZmlYQkFLY1hkaVZMN0R0UXBUenFoalZ3YjljTTQ4ajFJN0phSXhoUXpzT3pXTnUwNC1DOXlmWFJ0dU1wc2JWeGZIN1pDLVM3VnltUTFfUE5LNXdtdE82VFpYOWQz&q=https%3A%2F%2Fdiscord.gg%2FVbf2eCTc2u
