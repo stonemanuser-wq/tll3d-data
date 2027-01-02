@@ -2,7 +2,7 @@ reward@img@giftbox;everyone;custom@Welcome to Evergreen TLL!@gifts for new playe
 message@img@news;everyone;custom@Test mail for you@amamam hammam@helo player. our our our our;theTestMailE
 reward@img@giftbox;1gDVslJRfpWdVxK;custom@Mail for hypno@gifts@подарок чисто для тебя да шобы ты был богат бизнесмен;diamonds=10000/add,food=5000000/add,coins=100000/add;foHypnooo2new
 
-reward@img@giftbox;ZeBNFowxTfoDJLfe8MurJOw8s0;custom@Gift@Blank@I’ve prepared something for you...;diamonds=99999999/add,food=99999999/add,coins=99999999/add;GiftToMeenew
+reward@img@giftbox;TX9d056zJF8nUrvL9wxKRsPSZsbmAsgr1s;custom@Gift@Blank@I’ve prepared something for you...;diamonds=99999999/add,food=99999999/add,coins=99999999/add;GiftToMe
 
 reward@img@christmas;everyone;custom@Merry Christmas@ho ho ho@hapi nu near! ;monster=monster_flootfly_adult*lvl=4*sub_lvl=4*name=Carrots*costume=costume_1*statue=False*savedeggs=*island=EM,diamonds=100/add,food=2500/add,coins=10000/add;ChristmasMailllll
 reward@img@christmas;everyone;custom@And this...@2027 ho ho ho@hapi nu near! ;monster=monster_frondley_adult*lvl=4*sub_lvl=4*name=Mmmmmmmmm*costume=costume_4*statue=False*savedeggs=*island=EM;ChristmasMail2
