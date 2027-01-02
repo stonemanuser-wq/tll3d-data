@@ -13,6 +13,7 @@ monster_oaktopus_adult+monster_flootfly_adult=monster_coral_adult/70/00:12:00
 monster_quibble_adult+monster_flootfly_adult=monster_bannik_adult/70/00:12:00
 monster_spunge_adult+monster_flootfly_adult=monster_yaga_adult/60/01:04:00
 
+monster_noggin_adult+monster_toejammer_adult=monster_fwog_adult/80/00:07:00
 
 undof_monster_fwog+undof_monster_jamboree=undof_monster_test/100/00:00:00
 undof_monster_test+undof_monster_jamboree=undof_monster_phangler/100/00:00:05
