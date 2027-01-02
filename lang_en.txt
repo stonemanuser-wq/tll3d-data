@@ -120,6 +120,8 @@ str_download_vers=Download a new version
 str_vers_infoc=Your version of the game is outdated; download the new version by clicking the button below.
 str_connection_error=Connection error. Please restart the game.
 
+str_dourealyupgradeisland=Do you really want to upgrade the island? It will cost:
+
 str_airship=Euphonic Zeppelin
 str_airship_arrival=The zeppelin will arrive in\n<airship_time>
 str_airship_retrieval=The zeppelin will retrieve in\n<airship_time>
