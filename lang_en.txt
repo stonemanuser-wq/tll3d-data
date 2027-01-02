@@ -198,6 +198,9 @@ bio_monster_potbelly_adult=The adult potbelly is a loud and extroverted creature
 costume_monster_potbelly_adult_2=Impastah
 costume_monster_potbelly_adult_3=Wally W
 
+name_monster_noggin_adult=Noggin
+bio_monster_noggin_adult=Noggin bio wakawaka
+
 name_monster_tweedle_adult=Tweedle
 bio_monster_tweedle_adult=Adult Tweedles are known to migrate a lot from island to island, sometimes they travel to visit their friends while they also sometimes live on one once they get to understand it a lot with the help of their fellow monsters, a true adventuring bird we must say!!!
 costume_monster_tweedle_adult_2=Chill chick
